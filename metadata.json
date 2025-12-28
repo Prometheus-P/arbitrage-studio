@@ -1,0 +1,5 @@
+{
+  "name": "BTC Quant Arbitrage Dashboard",
+  "description": "A high-performance Bitcoin Cash-and-Carry arbitrage monitoring and trading platform featuring real-time data from Upbit and Binance via WebSockets.",
+  "requestFramePermissions": []
+}
